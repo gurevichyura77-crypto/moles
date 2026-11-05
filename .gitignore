@@ -1,0 +1,9 @@
+# служебное
+.vercel
+node_modules
+.shots
+
+# система
+desktop.ini
+Thumbs.db
+.DS_Store
